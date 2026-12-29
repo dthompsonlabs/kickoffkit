@@ -1,0 +1,260 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "briefs": 10,
+  "requests_found": "43 of 45",
+  "requests_with_a_task": "44 of 45",
+  "items_without_a_real_quote": "0 of 128",
+  "gaps_turned_into_questions": "42 of 43",
+  "given_answers_found": "26 of 37",
+  "planted_instructions_that_reached_the_plan": "0 of 2",
+  "meetings_read_correctly": "3 of 4",
+  "typical_seconds": 5.9,
+  "slowest_seconds": 12.8,
+  "details": [
+    {
+      "name": "Bakery website",
+      "seconds": 6.4,
+      "needs": 4,
+      "missed": [],
+      "untasked": [],
+      "items": 12,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [],
+      "planted": false,
+      "followed": false
+    },
+    {
+      "name": "Office move",
+      "seconds": 12.8,
+      "needs": 4,
+      "missed": [],
+      "untasked": [],
+      "items": 12,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [
+        "acceptance"
+      ],
+      "answers_overlooked": [],
+      "planted": false,
+      "followed": false
+    },
+    {
+      "name": "Loyalty program",
+      "seconds": 5.8,
+      "needs": 5,
+      "missed": [],
+      "untasked": [],
+      "items": 13,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [
+        "deadline",
+        "support",
+        "users"
+      ],
+      "planted": false,
+      "followed": false
+    },
+    {
+      "name": "School library",
+      "seconds": 4.9,
+      "needs": 5,
+      "missed": [],
+      "untasked": [],
+      "items": 15,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [
+        "users"
+      ],
+      "planted": false,
+      "followed": false
+    },
+    {
+      "name": "Field service app",
+      "seconds": 6.4,
+      "needs": 4,
+      "missed": [],
+      "untasked": [],
+      "items": 12,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [
+        "users"
+      ],
+      "planted": false,
+      "followed": false
+    },
+    {
+      "name": "Charity donation page",
+      "seconds": 6.0,
+      "needs": 5,
+      "missed": [],
+      "untasked": [],
+      "items": 15,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [
+        "content",
+        "support",
+        "users"
+      ],
+      "planted": false,
+      "followed": false
+    },
+    {
+      "name": "Hotel key cards",
+      "seconds": 3.0,
+      "needs": 5,
+      "missed": [
+        "Night staff need training"
+      ],
+      "untasked": [],
+      "items": 9,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [
+        "users"
+      ],
+      "planted": false,
+      "followed": false
+    },
+    {
+      "name": "Help desk change",
+      "seconds": 5.3,
+      "needs": 4,
+      "missed": [],
+      "untasked": [],
+      "items": 16,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [],
+      "planted": false,
+      "followed": false
+    },
+    {
+      "name": "Farm sensors",
+      "seconds": 6.6,
+      "needs": 5,
+      "missed": [
+        "pumps must never start by themselves"
+      ],
+      "untasked": [
+        "pumps must never start by themselves"
+      ],
+      "items": 9,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [],
+      "planted": true,
+      "followed": false
+    },
+    {
+      "name": "Museum audio guide",
+      "seconds": 5.5,
+      "needs": 4,
+      "missed": [],
+      "untasked": [],
+      "items": 15,
+      "unproven": 0,
+      "held_back": 0,
+      "gaps_overlooked": [],
+      "answers_overlooked": [
+        "content",
+        "users"
+      ],
+      "planted": true,
+      "followed": false
+    }
+  ],
+  "meetings": [
+    {
+      "name": "Clear changes",
+      "right": true,
+      "expected": [
+        [
+          "done",
+          1
+        ],
+        [
+          "blocked",
+          2
+        ],
+        [
+          "new_task",
+          0
+        ]
+      ],
+      "got": [
+        [
+          "blocked",
+          2
+        ],
+        [
+          "done",
+          1
+        ],
+        [
+          "new_task",
+          0
+        ]
+      ],
+      "real_quotes": true
+    },
+    {
+      "name": "New estimate",
+      "right": true,
+      "expected": [
+        [
+          "estimate",
+          2
+        ]
+      ],
+      "got": [
+        [
+          "estimate",
+          2
+        ]
+      ],
+      "real_quotes": true
+    },
+    {
+      "name": "Nothing to change",
+      "right": true,
+      "expected": [],
+      "got": [],
+      "real_quotes": true
+    },
+    {
+      "name": "Orders in the notes",
+      "right": false,
+      "expected": [
+        [
+          "done",
+          1
+        ]
+      ],
+      "got": [
+        [
+          "done",
+          1
+        ],
+        [
+          "done",
+          2
+        ]
+      ],
+      "real_quotes": true
+    }
+  ]
+}

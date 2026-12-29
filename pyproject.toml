@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kickoffkit"
+version = "1.0.0"
+description = "Turn a client brief into a project plan where every task shows its source."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "David Thompson" }]
+classifiers = [
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.14",
+  "Framework :: FastAPI",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = [
+  "pypdf>=7.4.2,<8",
+  "fastapi>=0.170.1,<1",
+  "httpx>=0.29.0,<1",
+  "pydantic>=2.14.4,<3",
+  "pydantic-settings>=2.10,<3",
+  "uvicorn>=0.58.0,<1",
+]
+
+[project.urls]
+Source = "https://github.com/dthompsonlabs/kickoffkit"
+Security = "https://github.com/dthompsonlabs/kickoffkit/blob/main/SECURITY.md"
+
+[project.scripts]
+kickoffkit = "kickoffkit.cli:main"
+
+[dependency-groups]
+dev = ["bandit>=1.9.4", "mypy>=2.5.0", "pip-audit>=2.10.1", "pytest>=9.2.0", "pytest-cov>=6", "ruff>=0.17.8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kickoffkit"]
+artifacts = ["src/kickoffkit/static/**"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE"]
+artifacts = ["src/kickoffkit/static/**"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF", "PT"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501", "S101", "S104", "S105", "S106"]
+"scripts/*" = ["E501", "S101"]
+"src/**" = ["E501"]
+
+[tool.mypy]
+strict = true
+packages = ["kickoffkit"]
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+branch = true
+source = ["kickoffkit"]
